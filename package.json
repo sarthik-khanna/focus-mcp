@@ -1,0 +1,30 @@
+{
+  "name": "focus-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that lets Claude Code jump straight to one UI component instead of reading your whole repo. Fewer tokens, focused edits.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": { "focus-mcp": "dist/index.js" },
+  "files": ["dist", "CLAUDE.snippet.md", "settings.snippet.json", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node test/client.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "model-context-protocol", "claude-code", "claude", "tokens", "token-optimization", "react", "nextjs", "developer-tools"],
+  "author": "Sarthik Khanna <https://github.com/sarthik-khanna>",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/sarthik-khanna/focus-mcp.git" },
+  "bugs": { "url": "https://github.com/sarthik-khanna/focus-mcp/issues" },
+  "homepage": "https://github.com/sarthik-khanna/focus-mcp#readme",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
